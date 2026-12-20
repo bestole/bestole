@@ -11,8 +11,8 @@ in NYC or remotely.
 
 📖 **[Book-to-Anki](https://github.com/bestole/book-to-anki)**
 
-While learning French, I developed a habit of underlining unfamiliar
-words in novels and manually turning them into flashcards. After
+While learning French, I developed a habit of underlining
+words I didn't know in books and turning them into flashcards. After
 way too many annotated books, I decided to automate it.
 
 I'm building a computer vision pipeline using Python, OpenCV, and
