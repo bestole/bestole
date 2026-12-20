@@ -41,4 +41,4 @@ I'm building a computer vision pipeline using Python, OpenCV, and Tesseract to t
 - 🇫🇷 Learned French to C1 and am currently learning Spanish through French.
 - 🏃 Enjoy rock climbing, running, and independent game development.
 - 🍇 Recently spent a month working on a vineyard in France.
-- 🐈 Bat habit of building cat-related software.
+- 🐈 Bad habit of building cat-related software.
